@@ -1,0 +1,502 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1540px;
+}
+
+.container {
+    padding: 40px 0px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    height: 50px;
+}
+
+.navbar h2 {
+    margin-right: 470px;
+    width: 167px;
+    height: 41px;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 100%;
+    color: #054C73;
+}
+
+.bar-section {
+    display: flex;
+    gap: 70px;
+}
+
+.bar-section a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 650;
+    font-size: 14px;
+}
+
+.hero {
+    height: 749px;
+    padding-top: 155px;
+    background-image: url('./images/scandinavian-interior-mockup-wall-decal-background-1.png')
+}
+
+.hero-text {
+    width: 643px;
+    height: 443px;
+    margin-left: 707px;
+    border-radius: 10px;
+    background-color: #DFE9F4;
+    padding: 39px 37px;
+}
+
+.hero-text span {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 3px;
+    color: #333333;
+}
+
+.hero-text h1 {
+    width: 510px;
+    height: 127px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 55px;
+    line-height: 65px;
+    color: #054C73;
+}
+
+.hero-text p {
+    width: 546px;
+    height: 78px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 39px;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+.hero-text button {
+    width: 229px;
+    height: 70px;
+    border-radius: 50px;
+    padding-top: 25px;
+    padding-right: 72px;
+    padding-bottom: 25px;
+    padding-left: 72px;
+    gap: 10px;
+    background-color: #054C73;
+    border: none;
+    color: #ffff;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    text-transform: uppercase;
+}
+
+.hero-text button:hover {
+    cursor: pointer;
+}
+
+.hero-bottom {
+    display: flex;
+    align-items: center;
+    padding-left: 115px;
+    gap: 125px;
+    height: 150px;
+    background-color: #F2F5FF;
+}
+
+.box {
+    display: flex;
+    gap: 30px;
+    width: 330px;
+    height: 55px;
+}
+
+.box-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.box-text h4 {
+    width: 180px;
+    height: 29px;
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 100%;
+    color: #333333;
+}
+
+.box-text p {
+    width: 227px;
+    height: 20px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+}
+
+.first-section {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+.first-section h2 {
+    margin: 60px 540px 20px;
+    width: 360px;
+    height: 39px;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    color: #333333;
+}
+
+.first-section p {
+    margin: 0 440px 88px;
+    width: 559px;
+    height: 30px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    text-align: center;
+    color: #666666;
+}
+
+.images {
+    position: relative;
+    display: flex;
+    gap: 40px;
+    width: 1145px;
+    height: 472px;
+    margin: 0 147px;
+
+}
+
+.img1 {
+    position: absolute;
+    left: 0;
+}
+
+.img2 {
+    position: absolute;
+    top: -38px;
+    left: 395px
+}
+
+.img3 {
+    position: absolute;
+    left: 790px;
+    top: 0;
+}
+
+.second-section {
+    display: flex;
+    background-color: #F2F5FF;
+    height: 874px;
+}
+
+.left-side {
+    margin: 296px 65px 296px 161px;
+    width: 514px;
+    height: 280px;
+}
+
+.left-side h2 {
+    width: 394px;
+    height: 39px;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.left-side p {
+    width: 505px;
+    height: 122px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 39px;
+    color: #2B324C;
+    margin-bottom: 30px;
+}
+
+.left-side button {
+    width: 228px;
+    height: 68px;
+    border-radius: 50px;
+    padding-top: 24px;
+    padding-right: 57px;
+    padding-bottom: 24px;
+    padding-left: 57px;
+    gap: 10px;
+    background-color: #054C73;
+    border: none;
+    color: #ffff;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+
+}
+
+.right-side {
+    position: relative;
+}
+
+.right-side .img1 {
+    width: 372px;
+    height: 373px;
+    margin: 250px 135px 251px 210px;
+}
+
+.right-side .img2 {
+    position: absolute;
+    left: -2px;
+    right: 203px;
+    top: 60px;
+    bottom: 60px;
+}
+
+.third-section h1 {
+    width: 314px;
+    height: 39px;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    color: #333333;
+    margin: 60px 586px 20px 540px;
+}
+
+.third-section p {
+    width: 559px;
+    height: 30px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    text-align: center;
+    color: #666666;
+    margin: 0 434px 50px 447px;
+}
+
+.rooms {
+    display: flex;
+    gap: 25px;
+    margin: 0 135px 30px;
+}
+
+.rooms img {
+    width: 380px;
+    height: 480px;
+}
+
+.rooms-name {
+    display: flex;
+
+}
+
+.rooms-name span {
+    margin: 0 10px;
+    font-weight: 600;
+    font-size: 24px;
+    color: #000000;
+}
+
+.rooms-name :first-child {
+    margin: 0 321px 60px 276px
+}
+
+.rooms-name :last-child {
+    margin: 0 262px 60px 305px;
+}
+
+hr {
+    border: 1px solid #D7D6D6;
+}
+
+.fourth-section {
+    padding-top: 60px;
+    padding-bottom: 197px;
+}
+
+.fourth-section h2 {
+    width: 227px;
+    height: 39px;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    color: #333333;
+    margin: 0 621px 20px 592px;
+}
+
+.fourth-section p {
+    width: 559px;
+    height: 30px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    text-align: center;
+    color: #666666;
+    margin: 0 434px 50px 447px;
+}
+
+.boxes {
+    display: flex;
+    padding: 0 130px;
+    gap: 20px;
+}
+
+.boxes h3 {
+    width: 250px;
+    height: 25px;
+    font-weight: 800;
+    font-size: 20px;
+    line-height: 100%;
+    color: #333333;
+    margin: 30px 74px 0;
+}
+
+.boxes p {
+    width: 381px;
+    height: 54px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+    margin: 10px;
+}
+
+.sign-up {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 363px;
+    background-color: #F2F5FF;
+    padding: 60px 0 60px;
+}
+
+.sign-up h2 {
+    width: 544px;
+    height: 42px;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    text-align: center;
+    color: #333333;
+    margin: 0 448px 10px;
+}
+
+.sign-up p {
+    width: 514px;
+    height: 71px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 39px;
+    text-align: center;
+    color: #666666;
+    margin: 0 459px 50px 467px;
+}
+
+
+.email-form {
+    display: flex;
+    border: 1px solid #054C73;
+    border-radius: 6px;
+    overflow: hidden;
+    width: 486px;
+    height: 70px;
+    margin: 0 501px 0 453px;
+}
+
+.email-form input {
+    flex: 1;
+    padding: 25px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    opacity: 30%;
+    color: #999;
+}
+
+.email-form button {
+    width: 153px;
+    height: 70px;
+    border-radius: 3px;
+    border-width: 1px;
+    border: none;
+    background-color: #054C73;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+footer {
+    display: flex;
+    gap: 23px;
+    width: 100%;
+    height: 386px;
+    background-color: #03344F;
+    padding-top: 49px;
+}
+
+.footer-left h2 {
+    margin: 0 0 34px 120px;
+    width: 154px;
+    height: 29px;
+    left: 120px;
+    font-weight: 700;
+    font-size: 24px;
+    color: #FFFFFF;
+}
+
+.footer-left p {
+    width: 400px;
+    height: 97px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #FFFFFF;
+    margin-left: 120px;
+}
+
+.footer-left a {
+    width: 122px;
+    height: 29px;
+    margin-left: 120px;
+    font-weight: 700;
+    font-size: 24px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.footer-right h3 {
+    width: 201px;
+    height: 29px;
+    font-weight: 700;
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-bottom: 23px;
+}
+
+.imgs {
+    display: flex;
+    gap: 21px;
+}
